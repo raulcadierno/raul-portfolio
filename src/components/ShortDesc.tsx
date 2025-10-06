@@ -1,5 +1,5 @@
 import React from "react";
-import profilePic from "../assets/me.jpeg";
+import profilePic from "../assets/profile.jpeg";
 
 const ShortDesc: React.FC = () => {
   return (

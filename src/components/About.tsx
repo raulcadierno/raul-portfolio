@@ -10,29 +10,32 @@ const About: React.FC = () => {
       <div className="max-w-3xl w-full mx-auto text-left text-white">
         <h2 className="text-3xl font-bold mb-8">✱ About me</h2>
 
-        {/* Layout responsivo */}
         <div className="flex flex-col-reverse md:flex-row items-center gap-8">
-          {/* Texto */}
           <p className="flex-1 text-gray-300 leading-relaxed">
-            Cupidatat aliquip veniam qui proident deserunt minim. Veniam
-            consequat mollit adipisicing dolor incididunt tempor cillum. Duis
-            ullamco id reprehenderit culpa commodo. Excepteur excepteur do do
-            Lorem dolor id sit officia. Ea consequat officia nisi id officia
-            laboris duis exercitation est ex elit fugiat reprehenderit. Fugiat
-            magna deserunt cupidatat cupidatat occaecat. Minim laborum mollit
-            laboris elit nisi esse velit occaecat mollit cillum velit excepteur.
-            <br />
-            <br />
-            Ipsum sint reprehenderit eiusmod fugiat Lorem exercitation quis
-            consequat culpa ex do et nisi anim. Ad cillum dolore consectetur
-            deserunt exercitation ex magna enim pariatur ex nostrud laboris
-            amet. Ea esse in elit culpa voluptate deserunt adipisicing tempor
-            qui dolore mollit esse magna. Adipisicing excepteur officia commodo
-            duis non dolore proident cupidatat deserunt.
+            I am a <strong className="text-amber-400">Java developer</strong>  with 3 years of experience in backend development, 
+            specializing in creating efficient and scalable solutions. 
+            Currently, I am expanding my skills in frontend development with React, 
+            which opens up new opportunities and allows me to tackle more comprehensive and versatile projects.
+
+            <br /><br />
+
+            I consider myself a friendly and cooperative person who enjoys teamwork 
+            and the exchange of ideas to achieve common goals. 
+            I highly value collaboration and always strive to contribute constructively.
+
+            <br /><br />
+
+            Experienced traveler, with only one target: try food from all over the world.
+            <br />I also enjoy spending time with friends and family, and I really value those moments.
+            <br />I used to be a scout before moving to the Netherlands.
+            <br />Coffee lover ☕️
           </p>
 
           {/* Imagen */}
-          <img src={profilePic} alt="Joseadora" className="w-full max-w-xs md:max-w-sm lg:max-w-md rounded-2xl object-cover mb-6 md:mb-0"
+          <img
+            src={profilePic}
+            alt="Joseadora"
+            className="w-44 md:w-56 lg:w-64 rounded-2xl object-cover mb-6 md:mb-0"
           />
         </div>
       </div>

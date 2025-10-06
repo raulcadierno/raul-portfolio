@@ -23,11 +23,13 @@ const ProfesionalExp: React.FC = () => {
                     <p className="text-xl mb-2">{project.company}</p>
                     <p className="text-gray-400 mb-2">{project.dates}</p>
                     
-                    {project.desc.split("\n").map((line, i) => (
-                    <p key={i} className="text-sm leading-relaxed">
-                        {line}
-                    </p>
-                    ))}
+                    <ul className="list-disc pl-5 space-y-1">
+                      {project.desc.split("\n").map((line, i) => (
+                        <li key={i} className="text-sm leading-relaxed">
+                          {line.trim()}
+                        </li>
+                      ))}
+                    </ul>
                 </div>
                 </div>
             ))}
