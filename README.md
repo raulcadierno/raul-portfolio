@@ -1,7 +1,55 @@
-# raul-portfolio
-Personal portfolio 
+# Raúl Cadierno Fraile - Personal Portfolio
 
-# React + TypeScript + Vite
+This is my personal portfolio website, built with React, TypeScript, Vite, and Tailwind CSS.
+
+## 🚀 Demo
+
+[Live Demo](https://raulcadierno.dev/)
+
+## 📦 Installation
+
+Clone the repository and install dependencies:
+
+```sh
+git clone https://github.com/raulcadierno/raul-portfolio.git
+cd raul-portfolio
+npm install
+npm run dev
+```
+
+## 🛠️ Technologies
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+## 📁 Project Structure
+
+- `src/components`: Main UI components (Header, Footer, About, Projects, etc.)
+- `src/data`: Data for experience, projects, education, etc.
+- `public`: Static files and images
+
+## ✨ Features
+
+- Responsive and modern design
+- Smooth transitions and animations
+- Section-based navigation
+- Project and experience cards
+
+## 📸 Screenshot
+
+![Portfolio Screenshot](public/profile.jpeg)
+
+## 📄 License
+
+MIT
+
+---
+
+> Based on the official Vite + React + TypeScript template.
+
+## React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
