@@ -37,10 +37,6 @@ npm run dev
 - Section-based navigation
 - Project and experience cards
 
-## 📸 Screenshot
-
-![Portfolio Screenshot](public/profile.jpeg)
-
 ## 📄 License
 
 MIT
