@@ -7,7 +7,7 @@ const Contact: React.FC = () => {
         <h2 className="text-3xl font-bold mb-6">Contact</h2>
         <p className="mb-4">Email: <a href="mailto:cadiernoraul@gmail.com" className="text-blue-500 hover:underline">cadiernoraul@gmail.com</a></p>
         <div className="flex justify-center gap-4">
-          <a href="https://github.com/raulcadierno" target="_blank" className="text-white hover:text-black">GitHub</a>
+          <a href="https://github.com/raulcadierno" target="_blank" className="text-white hover:text-amber-500">GitHub</a>
           <a href="https://www.linkedin.com/in/raul-cadierno-developer/" target="_blank" className="text-white hover:text-amber-500">LinkedIn</a>
         </div>
       </div>
